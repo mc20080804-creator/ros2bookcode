@@ -1,3 +1,6 @@
 {
-    "cmake.sourceDirectory": "/home/go1deng1ow/Documents/ros2/ros2bookcode/chapt1"
+    "cmake.sourceDirectory": "/home/go1deng1ow/Documents/ros2/ros2bookcode/chapt1",
+    "terminal.integrated.env.linux": {
+        "GTK_PATH": null
+    }
 }
